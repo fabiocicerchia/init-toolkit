@@ -7,7 +7,7 @@
 | latest   | ✅        |
 | < latest | ❌        |
 
-Only the latest release of `fabiocicerchia-init-toolkit` receives security fixes.
+Only the latest release of `init-toolkit` receives security fixes.
 
 ## Reporting a vulnerability
 
